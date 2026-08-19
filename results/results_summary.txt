@@ -1,0 +1,17 @@
+MNIST handwritten digit recognition results
+
+Dense:
+- Accuracy: 0.971800
+- Loss: 0.096178
+- Precision: 0.972140
+- Recall: 0.971800
+- F1-score: 0.971801
+
+CNN:
+- Accuracy: 0.990200
+- Loss: 0.028511
+- Precision: 0.990223
+- Recall: 0.990200
+- F1-score: 0.990195
+
+Conclusion: The CNN performed better on the measured MNIST test set. Its convolution and pooling layers preserve spatial relationships and learn local stroke patterns, which makes it appropriate for handwritten digit images.

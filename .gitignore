@@ -1,0 +1,24 @@
+# Virtual environment and Python-generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated training artifacts
+data/*
+!data/.gitkeep
+
+# Keep final saved models, reports, and presentation figures in the repository.
+# Only transient result files are ignored.
+results/*.log
+results/*.tmp
+
+# Temporary and local files
+*.log
+*.tmp
+.DS_Store
